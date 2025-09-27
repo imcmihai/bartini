@@ -56,7 +56,7 @@ const Hero = () => {
 	
 	const tl = gsap.timeline({
 	 scrollTrigger: {
-		trigger: "video",
+		trigger: "#video",
 		start: startValue,
 		end: endValue,
 		scrub: true,
@@ -119,10 +119,11 @@ const Hero = () => {
 	 
 	 <div className="video absolute inset-0">
 		<video
+		id="video"
 		 ref={videoRef}
 		 muted
 		 playsInline
-		 preload="auto"
+		 preload="metadata"
 		 src="/videos/output.mp4"
 		/>
 	 </div>

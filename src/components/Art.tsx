@@ -2,6 +2,7 @@ import { featureLists, goodLists } from "@/const";
 import { useMediaQuery } from "react-responsive";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import Image from "next/image";
 const Art = () =>{
 
     const isMobile = useMediaQuery({maxWidth: 767})
@@ -38,24 +39,34 @@ const Art = () =>{
                     <ul className="space-y-4 will-fade">
                         {goodLists.map((feature, index) => (
                             <li key={index} className="flex items-center gap-2">
-                                <img src='/images/check.png' alt='check'>
-                                </img>
+                                <Image 
+                                    src='/images/check.png' 
+                                    alt='check'
+                                    width={20}
+                                    height={20}
+                                />
                                 <p>{feature}</p>
                             </li>
                         ))}
                     </ul>
                     <div className="cocktail-img">
-                        <img 
-                        src='/images/under-img.jpg'
-                        alt="cocktail"
-                        className="abs-center masked-img size-full object-contain">
-                        </img>
+                        <Image 
+                            src='/images/under-img.jpg'
+                            alt="cocktail"
+                            width={400}
+                            height={600}
+                            className="abs-center masked-img size-full object-contain"
+                        />
                     </div>
                     <ul className="space-y-4 will-fade">
                         {featureLists.map((feature, index) => (
                             <li key={index} className="flex items-center gap-2">
-                                <img src='/images/check.png' alt='check'>
-                                </img>
+                                <Image 
+                                    src='/images/check.png' 
+                                    alt='check'
+                                    width={20}
+                                    height={20}
+                                />
                                 <p className="md:w-fit w-60">{feature}</p>
                             </li>
                         ))}

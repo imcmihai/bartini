@@ -1,6 +1,7 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { SplitText } from "gsap/all";
+import Image from "next/image";
 
 const About = () =>{
 
@@ -57,33 +58,55 @@ const About = () =>{
                 <div className="md:col-span-3">
                     <div className="noisy"/>
 
-                        <img src="/images/abt1.png" alt='grid-img-1'>
-                    </img>
+                        <Image 
+                            src="/images/abt1.png" 
+                            alt='grid-img-1'
+                            width={400}
+                            height={300}
+                        />
                 </div>
 
                 <div className="md:col-span-6">
                     <div className="noisy"/>
 
-                        <img src="/images/abt2.png" alt='grid-img-1'>
-                    </img>
+                        <Image 
+                            src="/images/abt2.png" 
+                            alt='grid-img-2'
+                            width={600}
+                            height={300}
+                        />
                 </div>
 
                 <div className="md:col-span-3">
                     <div className="noisy"/>
 
-                        <img src="/images/abt5.png" alt='grid-img-1'>
-                    </img>
+                        <Image 
+                            src="/images/abt5.png" 
+                            alt='grid-img-3'
+                            width={400}
+                            height={300}
+                        />
                 </div>
 
             </div>
             <div className="bottom-grid">
                     <div className="md:col-span-8">
                         <div className="noisy"></div>
-                        <img src='/images/abt3.png'></img>
+                        <Image 
+                            src='/images/abt3.png'
+                            alt='grid-img-4'
+                            width={600}
+                            height={400}
+                        />
                     </div>
                     <div className="md:col-span-4">
                         <div className="noisy"></div>
-                        <img src='/images/abt4.png'></img>
+                        <Image 
+                            src='/images/abt4.png'
+                            alt='grid-img-5'
+                            width={300}
+                            height={400}
+                        />
                     </div>
                 </div>
         </div>
